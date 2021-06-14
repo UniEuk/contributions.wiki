@@ -32,7 +32,7 @@ single reviewer accepts a change.
 
 
 ## Workflow
-
+[[figures/eukmap-multi_user_workflow.svg]]
 
 Any changes proposed to any taxon requires to first create draft. Once a draft
 has been created, the user who created the draft (initiator) or users invited by
