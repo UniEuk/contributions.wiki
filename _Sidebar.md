@@ -1,2 +1,2 @@
-* [Contribution](https://github.com/UniEuk/contributions/wiki/Contribution)
-  * [Sub](https://github.com/UniEuk/contributions/wiki/Contribution)
+[Contribution](https://github.com/UniEuk/contributions/wiki/Contribution)
+* [Sub](https://github.com/UniEuk/contributions/wiki/Contribution)
