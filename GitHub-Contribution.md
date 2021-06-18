@@ -13,6 +13,9 @@ platform by selecting GitHub as _identity provider_ on the
 [EukMap](https://eukmap.unieuk.org) login page (**not** the registration
 page). The EukMap account must have the same `username` as the GitHub account.
 
+Step-by-step instructions including screenshots how to contribute using GitHub
+are provide on the [[GitHub-Contribution: Step by Step]] page.
+
 ## Proposing Changes
 Users have to ask for _write_ permission on the GitHub `contributions`
 repository in order to propose changes. Changes then may be proposed by
@@ -22,7 +25,7 @@ be requested if necessary before the proposed changes are imported into the
 UniEuk taxonomy.
 
 ### File Requirements
-Files have to conform to the [EukMap TSV format](EukMap-TSV-Format) and,
+Files have to conform to the [[EukMap TSV format]] and,
 additionally, have to meet the following requirements:
 * The first line of the created/uploaded file must specify the parent taxon of
   the subtree that is to be updated.
