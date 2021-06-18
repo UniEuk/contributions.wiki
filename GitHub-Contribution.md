@@ -62,6 +62,8 @@ A;B;C;D     order
 A;B;C;D;E   species   AB00001
 A;B;C;F     order                 another value
 ```
+Generally, columns in the file will not be aligned as only a single
+tab must be used to separate columns/value.
 
 Incorrectly formatted file:
 ```
