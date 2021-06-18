@@ -137,7 +137,7 @@ Full list of supported fields (in alphabetic order):
   of terms supported by the NCBI taxonomy
   ([Schoch 2020](https://academic.oup.com/database/article/doi/10.1093/database/baaa062/5881509#supplementary-data)),
   as well as additional terms. The full list of supported terms is documented
-  in [Nomenclatural Status]()
+  in [[Nomenclatural Status]]
 * `synonyms`: [list]
   List of _taxonomic synonyms_. Compared to _alternative names,_ taxonomic
   synonyms are scientific names that have to follow specific rules according to
@@ -145,7 +145,7 @@ Full list of supported fields (in alphabetic order):
 * `type`: [controlled]
   Type of the taxon. The EukMap platform supports commonly used terms to
   describe the type of a taxon. The full list of supported terms is documented
-  in [Taxon Type]()
+  in [[Taxon Type]]
 
 
 ## Custom Fields
