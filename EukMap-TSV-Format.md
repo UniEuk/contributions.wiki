@@ -2,7 +2,7 @@ UniEuk / EukMap TSV import/export Format
 ===============================
 The TSV format is the primary format supported by the EukMap platform to import
 and export taxon related information. It is also used to replace/update taxa
-during the _replace_ operation.
+during the _replace_ operation. 
 
 The first line of the file must be a header describing / identifying all fields
 used within the file. The first field must be titled `taxon` and include the
@@ -34,6 +34,34 @@ A;B     phylum                    another value
 
 The parser supports two types of fields: supported (named) fields and custom
 fields containing arbitrary data that will be stored in a key-value map.
+
+## File Encoding
+Files have to be saved using UTF-8, UTF-16 or UTF-32 encoding to support non
+Latin Unicode characters, for example when specifying author names. Files may
+optionally include the Unicode Byte-Order-Marker at the beginning of the file.
+Values must not be quoted using single, double quotes, or any other suitable
+character for quoting. A value is considered to be quoted if the first and last
+character in a field match and are considered to be a quoting character. Quoted
+values may include tab and new line characters.
+
+Examples of quoted values:
+```
+taxon   rank      author          field
+A;      "domain"  Author Year     "some value
+A;B     phylum"                   another value
+```
+This file only specifies a single taxon because the value of field `field`
+starts with a `"` to quote the value. The quoted value ends with the `"` of the
+value of the `rank` field in the next line.
+
+Example of values that are not considered to be quoted:
+```
+taxon   rank      author                    field
+A;      domain"   Author "Year"             "some" value
+A;B     phylum    Author1 "Author2" Year    another value
+```
+The opening `"` using in `"some"` quote is not considered to quote a value
+because there is no matching `"` at the end of any other value.
 
 ## Supported (Named) Fields
 
