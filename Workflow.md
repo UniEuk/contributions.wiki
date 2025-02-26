@@ -7,30 +7,6 @@ taxa, renaming, moving, replacing and deleting existing taxa, as well as
 updating a taxon. Changes are prepared in a copy of the taxonomy (draft) by
 contributors which are then proposed for review (proposal).
 
-## Drafts and Proposals
-A draft is a set of changes to a single taxon or a group of taxa that may
-include any of the taxonomic operations. Drafts may be created by any
-contributor. A draft should have a short descriptive name and include a
-description of the users intention and why the changes are necessary. The user
-further has the option to cite an article to provide additional support for the
-proposed changes.
-
-A draft that has been proposed for review becomes a proposal which needs to be
-approved by a reviewer before it can be integrated into the taxonomy.
-
-## Contributor
-A contributor is a registered user with special privileges to propose changes to
-the taxonomy. Anonymous users and registered users do not have these privileges.
-
-## Reviewer
-A reviewer is a registered user that may review (accept/reject) proposals.
-Reviewers are responsible for specific group(s) of taxa and may only review
-proposals affecting these groups. Multiple reviewers may be responsible for a
-single group of taxa and a reviewer may be responsible for multiple groups. In
-case multiple reviewers are assigned to a group a taxa it is sufficient that a
-single reviewer accepts a change.
-
-
 ## Workflow
 [[figures/eukmap-multi_user_workflow.svg]]
 
