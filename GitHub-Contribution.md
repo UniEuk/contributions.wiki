@@ -1,5 +1,10 @@
-GitHub Contribution
-===================
+GitHub Contribution (obsolete)
+==============================
+
+This documentation should be condiered obsolete. Please register with the
+EukMap application at http://eukmap.unieuk.org, if you plan to contribue
+to the UniEuk taxonomy.
+
 
 The UniEuk project encourages taxonomists to provide feedback regarding the
 UniEuk taxonomy requesting additions, updates, and correction of the current

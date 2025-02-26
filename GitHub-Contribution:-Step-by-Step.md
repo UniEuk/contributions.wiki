@@ -1,5 +1,9 @@
-GitHub Contributions - Step-by-Step
+GitHub Contributions - Step-by-Step (obsolete)
 ===================================
+This documentation should be condiered obsolete. Please register with the
+EukMap application at http://eukmap.unieuk.org, if you plan to contribue
+to the UniEuk taxonomy.
+
 This sections provides step-by-stop instructions including screenshots how to
 propose changes via GitHub.
 
