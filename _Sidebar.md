@@ -4,6 +4,13 @@
 ## [[Workflow]]
 [[User Roles]]
 
+## Pages
+[[Taxonomy Page]] \
+[[Details Page]] \
+[[Releases Page]] \
+[[Candidate Page]] \
+[[Proposals Page]]
+
 ## [[Taxonomic Operations]]
 [[Create Taxon]] \
 [[Rename Taxon]] \
