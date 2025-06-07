@@ -11,6 +11,10 @@
 [[Candidate Page]] \
 [[Proposals Page]]
 
+## Proposals
+[[Create Proposal]] \
+[[Share Proposal]]
+
 ## [[Taxonomic Operations]]
 [[Create Taxon]] \
 [[Rename Taxon]] \
