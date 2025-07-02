@@ -13,10 +13,10 @@ the contributor to specify the name of the taxon and allows to provide optional
 data, such as a publication reference as the naming authority and the taxonomic
 rank.
 
-See [[Concepts#taxon]] for a full description of a _Taxon_ and associated data.
+See [[Taxon]] for a full description of a _Taxon_ and associated data.
 
-Newly created taxa are assigned a numerical identifier, the
-[[Concepts#taxon-identifier]](_UniEuk Taxon ID_), automatically.
+Newly created taxa are assigned a numerical identifier, the _UniEuk Taxon ID_
+([[Taxon#taxon-identifier]]), automatically.
 
 ## Screenshots
 * [create-taxon1.png](screenshots/taxonomic-operations/create-taxon/create-taxon1.png)
